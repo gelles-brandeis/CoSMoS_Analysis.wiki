@@ -2,7 +2,7 @@
 
 **Important caution**:  Incorrect usage of this software will lead you to incorrect conclusions about your data.  In its present state, how to use the software correctly is not obvious, and there is little documentation that explains its use.  Therefore, the software provided here is not easily used unless you have been trained by someone expert in its use.
 
-**No support**:  We regret that we _cannot provide any support for this software_ at present.  We currently have no funds that could be used to provide training or to support staff members to answer questions from other investigators.  We are actively seeking additonal funding further develop this software and to provide support and training, but cannot do so until funding is available.
+**No support**:  We regret that we _cannot provide any support for this software_ at present.  We currently have no funds that could be used to provide training or to support staff members to answer users' questions.  We are actively seeking additional funding to further develop this software and to provide support and training, but cannot do so until funding is available.
 
 **License**:
 This software is open source software licensed under the [GNU General Public License, version 3](http://www.gnu.org/licenses/gpl-3.0.txt). The license restricts what you can do with the software; please read the license for details.

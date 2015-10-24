@@ -2,10 +2,10 @@
 
 **Important caution**:  This is a preliminary version of the software.  Documentation is minimal and the user interface is not fully self-explanatory.  Therefore, the software in its present state is of value mainly to individuals who have already been trained by someone expert in its use.
 
-**No support**:  We think that the CoSMoS image analysis approach implemented in the software is useful, and we would very much like to encourage its use by other investigators.  Clearly, doing that will require preparing more documentation, implementing mechanisms to train new users and providing ways for users to have input into future development.  Unfortunately, we simply do not have at present the funding to do any of those things. Therefore, we are currently unable to provide any support for the software outside of our and our collaborators' labs.  We are applying for NIH funding to further develop this software and the underlying algorithms, and to provide support and training, but we cannot provide these services unless and until funding becomes available.  
+**No support**:  We think that the CoSMoS image analysis approach implemented in the software is useful, and we would very much like to encourage its use by other investigators.  Clearly, doing that will require preparing more documentation, implementing mechanisms to train new users and providing ways for users to have input into future development.  Unfortunately, we simply do not have at present the funding to do any of those things. Therefore, we are currently _unable to provide any support for the software_ outside of our and our collaborators' labs.  We are applying for NIH funding to further develop this software and the underlying algorithms, and to provide support and training, but we cannot provide these services unless and until funding becomes available.  
 
 **License**:
-This software is open source software licensed under the [GNU General Public License, version 3](http://www.gnu.org/licenses/gpl-3.0.txt). The license restricts what you can do with the software; please read the license for details.
+In order to allow it to be easily used by other researchers, this software is open-source software licensed under the [GNU General Public License (GPL), version 3](http://www.gnu.org/licenses/gpl-3.0.txt). The license does impose some restrictions; please read the license for details.
 
 **Author**:
 Larry J. Friedman;
@@ -15,6 +15,6 @@ PO Box 549110;
 Waltham, MA 02454-9110;
 larryfj@brandeis.edu
 
-**Acknowledgements**:  Some parts of CoSMoS_Analysi development were funded by grants from [NIGMS](http://www.nigms.nih.gov).
+**Acknowledgements**:  Some parts of CoSMoS_Analysis development were funded by grants from [NIGMS](http://www.nigms.nih.gov).
 
 **Citation**:  If you publish research that uses this software, you can cite https://github.com/gelles-brandeis/CoSMoS_Analysis

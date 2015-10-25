@@ -17,4 +17,4 @@ larryfj@brandeis.edu
 
 **Acknowledgements**:  Some parts of CoSMoS_Analysis development were funded by grants from [NIGMS](http://www.nigms.nih.gov).
 
-**Citation**:  If you publish research that uses this software, you can cite https://github.com/gelles-brandeis/CoSMoS_Analysis
+**Citation**:  If you publish research that uses this software and need a literature citation for your Methods section, you can cite the _Methods_ article mentioned above and/or https://github.com/gelles-brandeis/CoSMoS_Analysis

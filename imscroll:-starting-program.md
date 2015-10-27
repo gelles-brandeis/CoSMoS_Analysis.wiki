@@ -8,7 +8,7 @@ The program is called with a single argument `foldstruc`, but that argument is a
 
 Note that in the above definitions that the first member is NOT numbered (foldstruc.folder), but all files past the first member are numbered (foldstruc.folder2, etc. and the program allows up to 5 input tiff files).
 	
-If you are instead using GLIMSE image files (uncompressed binary files output by the LabView acquisition program used in our lab) you specify only the directory containing the GLIMSE image file.  For example,
+If you are instead using [Glimpse](https://github.com/gelles-brandeis/Glimpse) image files (uncompressed binary files output by the LabView acquisition program used in our lab) you specify only the directory containing the GLIMSE image file.  For example,
 
     >>foldstruc.gfolder= 'P:\image_data\August_10_2015\b31p46b_074\'
     >>foldstruc.gfolder2= 'P:\image_data\August_10_2015\b31p46c_075\'

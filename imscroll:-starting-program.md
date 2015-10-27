@@ -24,7 +24,7 @@ If you have information specifying the stage drift, that may be input as well us
 
 The format of the driftlist variable specified above is:
 
-    [ (image frame number) (x increment for that frame)  (y increment)   (time)]
+    (image frame number) (x increment for that frame) (y increment) (time)
 
 so the first few lines of the driftlist matrix might look like:
 

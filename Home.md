@@ -4,6 +4,9 @@
 
 **No support**:  We think that the CoSMoS image analysis approach implemented in the software is useful, and we would very much like to encourage its use by other investigators.  Clearly, doing that will require preparing more documentation, implementing mechanisms to train new users and providing ways for users to have input into future development.  Unfortunately, we simply do not have at present the funding to do any of those things. Therefore, we are currently _unable to provide any support for the software_ outside of our and our collaborators' labs.  We are applying for NIH funding to further develop this software and the underlying algorithms, and to provide support and training, but we cannot provide these services unless and until funding becomes available.  
 
+**Mailing list**:  We will announce major updates to the software on the mailing list `cosmos_analysis@lists.brandeis.edu`.  To subscribe to the list send a blank email to
+`sympa@lists.brandeis.edu` with the subject line `subscribe cosmos_analysis YourFirstName YourLastName`.
+
 **License**:
 In order to allow it to be easily used by other researchers, this software is open-source software licensed under the [GNU General Public License (GPL), version 3](http://www.gnu.org/licenses/gpl-3.0.txt). The license does impose some restrictions; please read the license for details.
 

@@ -1,0 +1,1 @@
+**imscroll** is a program for performing analysis of single molecule fluorescence images.  It is intended to allow a user to mark sites of a fluorescent target substrate molecule and subsequently detect bindings to that target molecule by other fluorescent molecular species, as described in _Methods_ 86:27 (2015).  
